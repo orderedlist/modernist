@@ -1,6 +1,6 @@
 # Modernist Theme
 
-[Demo the Theme](http://orderedlist.github.com/modernist/)
+[Demo the Theme](https://orderedlist.com/modernist/)
 
 This is the raw HTML and styles that are used for the *modernist* theme on [GitHub Pages](http://pages.github.com/).
 
